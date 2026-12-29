@@ -1,0 +1,12 @@
+1. Create a file with vim or edit this file to practice vim cmds.
+2. Create a file/dir anywhere and find it using locate or find cmd.
+3. After finding the file, zip it in cwd using gzip/tar
+4. Create a tar bar and then append files to it
+5. Change the permissions of it and then change its ownership to something newly created using groupadd or useradd
+6. create a file then rename it
+7. Delete/Move/Copy stuff
+8. Tryout rsync
+9. use grep -E (extended grep) to search for files n stuff
+10. Tryout regex expressions
+11. Sort based on a key column n numerical sorting
+12. Sort files using multiple keys and the date field

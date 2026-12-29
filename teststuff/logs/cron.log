@@ -1,0 +1,1102 @@
+Get:1 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Hit:2 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:3 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:4 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [272 kB]
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Get:6 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [330 kB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [71.6 kB]
+Get:8 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [31.2 kB]
+Get:9 http://security.ubuntu.com/ubuntu resolute-security/main amd64 c-n-f Metadata [4,616 B]
+Get:10 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [130 kB]
+Get:11 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [41.2 kB]
+Get:12 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [43.1 kB]
+Get:13 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 c-n-f Metadata [3,552 B]
+Get:14 http://in.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [86.7 kB]
+Get:15 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [53.0 kB]
+Get:16 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 c-n-f Metadata [5,756 B]
+Get:17 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [247 kB]
+Get:18 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [45.5 kB]
+Get:19 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [201 kB]
+Get:20 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [62.5 kB]
+Get:21 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [153 kB]
+Fetched 2,058 kB in 3s (695 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+25 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:2 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:3 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:4 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [293 kB]
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Get:6 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [358 kB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [76.5 kB]
+Get:8 http://in.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [91.7 kB]
+Get:9 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [31.2 kB]
+Get:10 http://security.ubuntu.com/ubuntu resolute-security/restricted amd64 Packages [245 kB]
+Get:11 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [53.1 kB]
+Get:12 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [255 kB]
+Get:13 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [47.6 kB]
+Get:14 http://security.ubuntu.com/ubuntu resolute-security/restricted Translation-en [45.5 kB]
+Get:15 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [209 kB]
+Get:16 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [138 kB]
+Get:17 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [65.0 kB]
+Get:18 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [153 kB]
+Get:19 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [43.9 kB]
+Get:20 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [43.1 kB]
+Fetched 2,424 kB in 4s (645 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+50 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:2 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:3 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:4 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [136 kB]
+Get:5 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [392 kB]
+Get:6 http://in.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [99.8 kB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [331 kB]
+Get:8 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [61.9 kB]
+Get:9 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [290 kB]
+Get:10 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [54.7 kB]
+Get:11 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [220 kB]
+Get:12 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [71.7 kB]
+Get:13 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [154 kB]
+Get:14 http://in.archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64 Packages [10.6 kB]
+Get:15 http://in.archive.ubuntu.com/ubuntu resolute-updates/multiverse Translation-en [2,840 B]
+Get:16 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Packages [640 B]
+Get:17 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe Translation-en [300 B]
+Get:18 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [83.5 kB]
+Get:19 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [32.7 kB]
+Get:20 http://security.ubuntu.com/ubuntu resolute-security/restricted amd64 Packages [279 kB]
+Get:21 http://security.ubuntu.com/ubuntu resolute-security/restricted Translation-en [52.3 kB]
+Get:22 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [148 kB]
+Get:23 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [47.5 kB]
+Get:24 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [43.1 kB]
+Get:25 http://security.ubuntu.com/ubuntu resolute-security/multiverse amd64 Packages [9,020 B]
+Get:26 http://security.ubuntu.com/ubuntu resolute-security/multiverse Translation-en [2,660 B]
+Fetched 2,797 kB in 4s (770 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+71 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:2 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+71 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Get:1 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Hit:2 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:3 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Get:5 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [396 kB]
+Get:6 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [335 kB]
+Get:7 http://in.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [101 kB]
+Get:8 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [84.9 kB]
+Get:9 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [62.0 kB]
+Get:10 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [32.8 kB]
+Get:11 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [298 kB]
+Get:12 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [149 kB]
+Get:13 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [48.1 kB]
+Get:14 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [43.2 kB]
+Get:15 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [57.3 kB]
+Get:16 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [153 kB]
+Fetched 2,035 kB in 19s (109 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+8 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:2 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:3 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:4 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [424 kB]
+Get:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:6 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [97.9 kB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.6 kB]
+Get:8 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [549 kB]
+Get:9 http://security.ubuntu.com/ubuntu resolute-security/restricted amd64 Packages [361 kB]
+Get:10 http://security.ubuntu.com/ubuntu resolute-security/restricted Translation-en [70.0 kB]
+Get:11 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [159 kB]
+Get:12 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [51.2 kB]
+Get:13 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [43.2 kB]
+Get:14 http://in.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [128 kB]
+Get:15 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [97.8 kB]
+Get:16 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [371 kB]
+Get:17 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [71.7 kB]
+Get:18 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [252 kB]
+Get:19 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [84.4 kB]
+Get:20 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [188 kB]
+Get:21 http://in.archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64 Packages [11.3 kB]
+Get:22 http://in.archive.ubuntu.com/ubuntu resolute-updates/multiverse Translation-en [3,032 B]
+Get:23 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Packages [3,132 B]
+Get:24 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe Translation-en [7,988 B]
+Get:25 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,056 B]
+Fetched 3,431 kB in 7s (523 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+65 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:3 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+2 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:4 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+2 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Get:2 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:5 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.7 kB]
+Get:6 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:7 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [98.2 kB]
+Get:8 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [43.2 kB]
+Get:9 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [188 kB]
+Get:10 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,056 B]
+Fetched 788 kB in 3s (230 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+2 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Get:1 https://download.docker.com/linux/ubuntu resolute InRelease [32.5 kB]
+Get:2 https://download.docker.com/linux/ubuntu resolute/stable amd64 Packages [24.9 kB]
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:4 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:5 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:6 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [471 kB]
+Get:8 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [601 kB]
+Get:9 http://in.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [142 kB]
+Get:10 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [97.8 kB]
+Get:11 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [109 kB]
+Get:12 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [407 kB]
+Get:13 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.6 kB]
+Get:14 http://security.ubuntu.com/ubuntu resolute-security/restricted amd64 Packages [397 kB]
+Get:15 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [79.5 kB]
+Get:16 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [268 kB]
+Get:17 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [88.3 kB]
+Get:18 http://security.ubuntu.com/ubuntu resolute-security/restricted Translation-en [77.8 kB]
+Get:19 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [188 kB]
+Get:20 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [171 kB]
+Get:21 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,056 B]
+Get:22 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [53.8 kB]
+Get:23 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [43.4 kB]
+Fetched 3,712 kB in 4s (950 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+70 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+4 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+4 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+4 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:4 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+4 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Get:2 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:6 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.6 kB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [43.4 kB]
+Get:8 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [601 kB]
+Get:9 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [97.8 kB]
+Get:10 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [268 kB]
+Get:11 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [188 kB]
+Get:12 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,056 B]
+Fetched 1,657 kB in 4s (396 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+4 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+4 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+4 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Get:1 https://download.docker.com/linux/ubuntu resolute InRelease [32.5 kB]
+Get:2 https://download.docker.com/linux/ubuntu resolute/stable amd64 Packages [25.1 kB]
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:4 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:5 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:6 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.7 kB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [43.5 kB]
+Get:8 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:9 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [601 kB]
+Get:10 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [97.9 kB]
+Get:11 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [268 kB]
+Get:12 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [188 kB]
+Get:13 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,056 B]
+Fetched 1,715 kB in 7s (230 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+4 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Get:1 https://download.docker.com/linux/ubuntu resolute InRelease [32.5 kB]
+Get:2 https://download.docker.com/linux/ubuntu resolute/stable amd64 Packages [25.4 kB]
+Get:3 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:5 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:6 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [471 kB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.6 kB]
+Get:8 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [171 kB]
+Get:9 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [43.5 kB]
+Get:10 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:11 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [601 kB]
+Get:12 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [98.0 kB]
+Get:13 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [409 kB]
+Get:14 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [79.5 kB]
+Get:15 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [268 kB]
+Get:16 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [188 kB]
+Get:17 http://in.archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64 Packages [11.6 kB]
+Get:18 http://in.archive.ubuntu.com/ubuntu resolute-updates/multiverse Translation-en [3,036 B]
+Get:19 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,056 B]
+Fetched 2,860 kB in 4s (649 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+29 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Get:1 https://download.docker.com/linux/ubuntu resolute InRelease [32.5 kB]
+Get:2 https://download.docker.com/linux/ubuntu resolute/stable amd64 Packages [25.5 kB]
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:4 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:5 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:6 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [471 kB]
+Get:8 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [603 kB]
+Get:9 http://in.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [143 kB]
+Get:10 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [97.9 kB]
+Get:11 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [285 kB]
+Get:12 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [91.0 kB]
+Get:13 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [188 kB]
+Get:14 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,056 B]
+Get:15 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [110 kB]
+Get:16 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.6 kB]
+Get:17 http://security.ubuntu.com/ubuntu resolute-security/restricted amd64 Packages [399 kB]
+Get:18 http://security.ubuntu.com/ubuntu resolute-security/restricted Translation-en [77.7 kB]
+Get:19 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [171 kB]
+Get:20 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [43.4 kB]
+Get:21 http://security.ubuntu.com/ubuntu resolute-security/multiverse amd64 Packages [10.8 kB]
+Get:22 http://security.ubuntu.com/ubuntu resolute-security/multiverse Translation-en [2,844 B]
+Fetched 3,211 kB in 4s (895 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+34 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:6 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [603 kB]
+Get:7 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [285 kB]
+Fetched 1,162 kB in 5s (243 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+34 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:3 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:6 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [603 kB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.7 kB]
+Get:8 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [97.9 kB]
+Get:9 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [285 kB]
+Get:10 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [188 kB]
+Get:11 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,056 B]
+Get:12 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [43.5 kB]
+Fetched 1,677 kB in 4s (424 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+34 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:3 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:4 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:5 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [172 kB]
+Get:6 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [54.1 kB]
+Hit:7 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Get:8 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [603 kB]
+Get:9 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [285 kB]
+Get:10 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [91.3 kB]
+Fetched 1,480 kB in 3s (427 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+34 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Get:1 https://download.docker.com/linux/ubuntu resolute InRelease [32.5 kB]
+Get:2 https://download.docker.com/linux/ubuntu resolute/stable amd64 Packages [26.6 kB]
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:4 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:5 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:6 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [526 kB]
+Get:7 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:8 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [123 kB]
+Get:9 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.7 kB]
+Get:10 http://security.ubuntu.com/ubuntu resolute-security/restricted amd64 Packages [437 kB]
+Get:11 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [674 kB]
+Get:12 http://security.ubuntu.com/ubuntu resolute-security/restricted Translation-en [86.2 kB]
+Get:13 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [177 kB]
+Get:14 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [56.3 kB]
+Get:15 http://in.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [159 kB]
+Get:16 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [43.4 kB]
+Get:17 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [97.8 kB]
+Get:18 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [457 kB]
+Get:19 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [90.8 kB]
+Get:20 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [302 kB]
+Get:21 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [96.7 kB]
+Get:22 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [190 kB]
+Ign:22 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components
+Get:23 http://in.archive.ubuntu.com/ubuntu resolute-updates/multiverse Translation-en [3,172 B]
+Get:24 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,056 B]
+Get:22 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [190 kB]
+Fetched 3,863 kB in 48s (79.9 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+60 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:2 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Hit:4 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:5 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+60 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Get:1 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:2 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [543 kB]
+Get:3 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [127 kB]
+Get:4 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.7 kB]
+Get:5 http://security.ubuntu.com/ubuntu resolute-security/restricted amd64 Packages [443 kB]
+Get:6 http://security.ubuntu.com/ubuntu resolute-security/restricted Translation-en [87.8 kB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [187 kB]
+Get:8 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [59.3 kB]
+Get:9 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [43.4 kB]
+Get:10 https://download.docker.com/linux/ubuntu resolute InRelease [32.5 kB]
+Ign:11 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Ign:12 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Ign:13 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Ign:13 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Ign:12 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Ign:11 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Ign:11 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Ign:12 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Ign:13 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Err:13 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+  Unable to connect to in.archive.ubuntu.com:http:
+Err:12 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+  Unable to connect to in.archive.ubuntu.com:http:
+Err:11 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+  Could not connect to in.archive.ubuntu.com:80 (2620:2d:4002:1::102). - connect (111: Connection refused) Could not connect to in.archive.ubuntu.com:80 (2620:2d:4000:1::103). - connect (111: Connection refused) Could not connect to in.archive.ubuntu.com:80 (2a06:bc80:0:1000::16). - connect (111: Connection refused) Could not connect to in.archive.ubuntu.com:80 (2620:2d:4002:1::103). - connect (111: Connection refused) Could not connect to in.archive.ubuntu.com:80 (2620:2d:4000:1::102). - connect (111: Connection refused) Could not connect to in.archive.ubuntu.com:80 (2620:2d:4000:1::101). - connect (111: Connection refused) Could not connect to in.archive.ubuntu.com:80 (2a06:bc80:0:1000::17). - connect (111: Connection refused) Could not connect to in.archive.ubuntu.com:80 (2620:2d:4002:1::101). - connect (111: Connection refused) Could not connect to in.archive.ubuntu.com:80 (2a06:bc80:0:1000::18). - connect (111: Connection refused)
+  Unable to connect to in.archive.ubuntu.com:http:
+Fetched 1,707 kB in 36s (47.8 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+62 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Get:1 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Hit:2 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:3 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:4 https://download.docker.com/linux/ubuntu resolute InRelease [32.5 kB]
+Get:5 https://download.docker.com/linux/ubuntu resolute/stable amd64 Packages [27.3 kB]
+Get:6 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Ign:6 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Get:7 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [716 kB]
+Hit:1 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:2 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:3 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:4 https://download.docker.com/linux/ubuntu resolute InRelease [32.5 kB]
+Get:5 https://download.docker.com/linux/ubuntu resolute/stable amd64 Packages [27.3 kB]
+Get:6 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [550 kB]
+Get:7 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:8 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [716 kB]
+Get:9 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [129 kB]
+Get:10 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.7 kB]
+Get:11 http://in.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [167 kB]
+Get:12 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [97.7 kB]
+Get:13 http://security.ubuntu.com/ubuntu resolute-security/restricted amd64 Packages [445 kB]
+Ign:13 http://security.ubuntu.com/ubuntu resolute-security/restricted amd64 Packages
+Ign:12 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components
+Get:14 http://security.ubuntu.com/ubuntu resolute-security/restricted Translation-en [89.7 kB]
+Get:15 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [486 kB]
+Ign:14 http://security.ubuntu.com/ubuntu resolute-security/restricted Translation-en
+Get:16 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [191 kB]
+Ign:15 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages
+Get:17 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [97.7 kB]
+                                                                                                                                                                    Get:1 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Hit:2 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:3 https://download.docker.com/linux/ubuntu resolute InRelease [32.5 kB]
+Get:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:5 https://download.docker.com/linux/ubuntu resolute/stable amd64 Packages [27.8 kB]
+Get:6 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [550 kB]
+Get:8 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [129 kB]
+Get:9 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.7 kB]
+Get:11 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [716 kB]
+Get:11 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [716 kB]
+Get:11 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [716 kB]
+Get:11 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [716 kB]
+Get:9 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.7 kB]
+Get:15 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [98.1 kB]
+Get:16 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [97.7 kB]
+Get:17 http://security.ubuntu.com/ubuntu resolute-security/restricted Translation-en [89.7 kB]
+Get:18 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [315 kB]
+Get:19 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [191 kB]
+Get:20 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [201 kB]
+Get:21 http://in.archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64 Packages [11.9 kB]
+Get:22 http://in.archive.ubuntu.com/ubuntu resolute-updates/multiverse Translation-en [3,276 B]
+Get:23 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,060 B]
+Get:24 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [60.4 kB]
+Get:25 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [55.5 kB]
+Fetched 2,222 kB in 6s (378 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+67 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Hit:5 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+2 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:3 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:5 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.7 kB]
+Get:6 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [55.5 kB]
+Get:8 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [717 kB]
+Get:9 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [97.9 kB]
+Get:10 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [315 kB]
+Get:11 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [201 kB]
+Get:12 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Packages [3,136 B]
+Get:13 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,060 B]
+Fetched 1,848 kB in 7s (256 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+2 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+2 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:3 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+2 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Get:1 https://download.docker.com/linux/ubuntu resolute InRelease [32.5 kB]
+Hit:2 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Get:6 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [717 kB]
+Fetched 886 kB in 21s (42.3 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+2 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Get:2 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:5 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [559 kB]
+Get:6 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [131 kB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [198 kB]
+Get:8 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [62.6 kB]
+Hit:9 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Get:10 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [726 kB]
+Get:11 http://in.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [170 kB]
+Get:12 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [490 kB]
+Get:13 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [97.7 kB]
+Get:14 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [320 kB]
+Get:15 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [103 kB]
+Fetched 3,131 kB in 4s (795 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+2 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Get:2 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:5 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [561 kB]
+Get:6 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [132 kB]
+Get:8 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.7 kB]
+Get:9 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [198 kB]
+Get:10 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [55.7 kB]
+Get:11 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [728 kB]
+Get:12 http://in.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [170 kB]
+Get:13 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [98.4 kB]
+Get:14 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [320 kB]
+Get:15 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [201 kB]
+Get:16 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,060 B]
+Fetched 2,923 kB in 4s (675 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+2 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Get:1 https://download.docker.com/linux/ubuntu resolute InRelease [32.5 kB]
+Get:2 https://download.docker.com/linux/ubuntu resolute/stable amd64 Packages [29.5 kB]
+Get:3 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:5 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:6 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [601 kB]
+Get:7 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:8 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [737 kB]
+Get:9 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [138 kB]
+Get:10 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.7 kB]
+Get:11 http://security.ubuntu.com/ubuntu resolute-security/restricted amd64 Packages [495 kB]
+Get:12 http://security.ubuntu.com/ubuntu resolute-security/restricted Translation-en [99.6 kB]
+Get:13 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [201 kB]
+Get:14 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [65.4 kB]
+Get:15 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [55.6 kB]
+Get:16 http://security.ubuntu.com/ubuntu resolute-security/multiverse amd64 Packages [20.0 kB]
+Get:17 http://security.ubuntu.com/ubuntu resolute-security/multiverse Translation-en [3,728 B]
+Get:18 http://in.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [173 kB]
+Get:19 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [110 kB]
+Get:20 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [508 kB]
+Get:21 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [101 kB]
+Get:22 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [329 kB]
+Get:23 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [107 kB]
+Get:24 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [201 kB]
+Get:25 http://in.archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64 Packages [21.0 kB]
+Get:26 http://in.archive.ubuntu.com/ubuntu resolute-updates/multiverse Translation-en [4,168 B]
+Get:27 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,060 B]
+Fetched 4,491 kB in 5s (991 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+35 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Get:1 https://download.docker.com/linux/ubuntu resolute InRelease [32.5 kB]
+Get:2 https://download.docker.com/linux/ubuntu resolute/stable amd64 Packages [31.9 kB]
+Get:3 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:5 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:6 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [606 kB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [141 kB]
+Get:8 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.8 kB]
+Get:9 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [205 kB]
+Get:10 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [67.7 kB]
+Get:11 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [55.6 kB]
+Get:12 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:13 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [744 kB]
+Get:14 http://in.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [176 kB]
+Get:15 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [110 kB]
+Get:16 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [334 kB]
+Get:17 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [110 kB]
+Get:18 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [201 kB]
+Get:19 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,056 B]
+Fetched 3,275 kB in 5s (678 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+61 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Get:1 https://download.docker.com/linux/ubuntu resolute InRelease [32.5 kB]
+Hit:2 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:3 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:5 https://download.docker.com/linux/ubuntu resolute/stable amd64 Packages [32.3 kB]
+Get:6 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [607 kB]
+Get:8 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [803 kB]
+Get:9 http://in.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [184 kB]
+Get:10 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [141 kB]
+Get:11 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [110 kB]
+Get:12 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.7 kB]
+Get:13 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [542 kB]
+Get:14 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [206 kB]
+Get:15 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [67.9 kB]
+Get:16 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [55.5 kB]
+Get:17 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [112 kB]
+Get:18 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [374 kB]
+Get:19 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [118 kB]
+Get:20 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [201 kB]
+Get:21 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,060 B]
+Fetched 4,045 kB in 4s (998 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+38 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+2 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Get:2 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:5 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [650 kB]
+Get:6 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [146 kB]
+Get:8 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.7 kB]
+Get:9 http://security.ubuntu.com/ubuntu resolute-security/restricted amd64 Packages [527 kB]
+Get:10 http://security.ubuntu.com/ubuntu resolute-security/restricted Translation-en [108 kB]
+Get:11 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [55.4 kB]
+Get:12 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [803 kB]
+Get:13 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [110 kB]
+Get:14 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [374 kB]
+Get:15 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [201 kB]
+Get:16 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,056 B]
+Fetched 3,432 kB in 3s (1,254 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+2 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Get:1 https://download.docker.com/linux/ubuntu resolute InRelease [32.5 kB]
+Get:2 https://download.docker.com/linux/ubuntu resolute/stable amd64 Packages [33.1 kB]
+Get:3 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:5 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:6 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [656 kB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [148 kB]
+Get:8 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:9 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.7 kB]
+Get:10 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [208 kB]
+Get:11 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [68.7 kB]
+Get:12 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [62.8 kB]
+Get:13 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [844 kB]
+Get:14 http://in.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [192 kB]
+Get:15 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [110 kB]
+Get:16 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [571 kB]
+Get:17 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [119 kB]
+Get:18 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [376 kB]
+Get:19 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [118 kB]
+Get:20 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [201 kB]
+Get:21 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,056 B]
+Fetched 4,199 kB in 4s (935 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+29 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:3 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:6 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [844 kB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [656 kB]
+Get:8 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [110 kB]
+Get:9 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [376 kB]
+Get:10 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [118 kB]
+Get:11 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [201 kB]
+Get:12 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,056 B]
+Get:13 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.7 kB]
+Get:14 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [208 kB]
+Get:15 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [68.9 kB]
+Get:16 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [62.7 kB]
+Fetched 3,103 kB in 3s (963 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+2 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+2 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:3 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:4 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:5 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [667 kB]
+Get:6 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [151 kB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/restricted amd64 Packages [534 kB]
+Hit:8 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Get:9 http://security.ubuntu.com/ubuntu resolute-security/restricted Translation-en [110 kB]
+Get:10 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [211 kB]
+Get:11 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [70.7 kB]
+Get:12 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [867 kB]
+Get:13 http://in.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [195 kB]
+Get:14 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [598 kB]
+Get:15 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [124 kB]
+Get:16 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [380 kB]
+Get:17 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [120 kB]
+Fetched 4,302 kB in 24s (182 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+7 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Get:6 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [867 kB]
+Get:7 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [380 kB]
+Fetched 1,384 kB in 3s (465 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+7 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Get:2 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:5 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [716 kB]
+Get:6 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:7 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [868 kB]
+Get:8 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [157 kB]
+Get:9 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.7 kB]
+Get:10 http://security.ubuntu.com/ubuntu resolute-security/restricted amd64 Packages [583 kB]
+Get:11 http://security.ubuntu.com/ubuntu resolute-security/restricted Translation-en [121 kB]
+Get:12 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [62.7 kB]
+Get:13 http://in.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [195 kB]
+Get:14 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [110 kB]
+Get:15 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [602 kB]
+Get:16 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [125 kB]
+Get:17 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [389 kB]
+Get:18 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [122 kB]
+Get:19 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [201 kB]
+Get:20 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,056 B]
+Fetched 4,709 kB in 4s (1,093 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+5 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Get:1 https://download.docker.com/linux/ubuntu resolute InRelease [32.5 kB]
+Get:2 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:3 https://download.docker.com/linux/ubuntu resolute/stable amd64 Packages [33.3 kB]
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:5 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:6 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [717 kB]
+Hit:7 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Get:8 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [868 kB]
+Get:9 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [157 kB]
+Get:10 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [211 kB]
+Get:11 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [389 kB]
+Fetched 2,683 kB in 3s (798 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+6 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Get:1 https://download.docker.com/linux/ubuntu resolute InRelease [32.5 kB]
+Get:2 https://download.docker.com/linux/ubuntu resolute/stable amd64 Packages [33.7 kB]
+Get:3 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:5 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:6 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [717 kB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [157 kB]
+Get:8 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.7 kB]
+Get:9 http://security.ubuntu.com/ubuntu resolute-security/restricted amd64 Packages [586 kB]
+Get:10 http://security.ubuntu.com/ubuntu resolute-security/restricted Translation-en [122 kB]
+Get:11 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [220 kB]
+Get:12 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [72.5 kB]
+Get:13 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [62.8 kB]
+Get:14 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:15 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [868 kB]
+Get:16 http://in.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [195 kB]
+Get:17 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [110 kB]
+Get:18 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [389 kB]
+Get:19 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [122 kB]
+Get:20 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [201 kB]
+Get:21 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,056 B]
+Fetched 4,348 kB in 9s (472 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+11 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+5 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+3 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:3 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+3 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+3 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+3 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:3 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:4 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:5 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.7 kB]
+Get:6 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [62.7 kB]
+Get:8 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [110 kB]
+Get:9 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [201 kB]
+Get:10 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,056 B]
+Fetched 833 kB in 2s (390 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+3 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Get:1 https://download.docker.com/linux/ubuntu resolute InRelease [32.5 kB]
+Get:2 https://download.docker.com/linux/ubuntu resolute/stable amd64 Packages [34.6 kB]
+Get:3 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:5 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:6 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [721 kB]
+Get:7 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:8 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [900 kB]
+Get:9 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [158 kB]
+Get:10 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.7 kB]
+Get:11 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [222 kB]
+Get:12 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [72.7 kB]
+Get:13 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [62.8 kB]
+Get:14 http://in.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [200 kB]
+Get:15 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [110 kB]
+Get:16 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [627 kB]
+Get:17 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [130 kB]
+Get:18 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [393 kB]
+Get:19 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [124 kB]
+Get:20 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [201 kB]
+Get:21 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,056 B]
+Fetched 4,447 kB in 4s (1,094 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+24 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:3 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Hit:4 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Get:6 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [900 kB]
+Get:7 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [393 kB]
+Fetched 1,431 kB in 2s (610 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+All packages are up to date.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+All packages are up to date.
+Get:1 https://download.docker.com/linux/ubuntu resolute InRelease [32.5 kB]
+Get:2 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:3 https://download.docker.com/linux/ubuntu resolute/stable amd64 Packages [35.7 kB]
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:5 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:6 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [764 kB]
+Get:7 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:8 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [926 kB]
+Get:9 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [165 kB]
+Get:10 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.6 kB]
+Get:11 http://security.ubuntu.com/ubuntu resolute-security/restricted amd64 Packages [615 kB]
+Get:12 http://security.ubuntu.com/ubuntu resolute-security/restricted Translation-en [128 kB]
+Get:13 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [228 kB]
+Get:14 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [74.4 kB]
+Get:15 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [62.8 kB]
+Get:16 http://in.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [205 kB]
+Get:17 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [110 kB]
+Get:18 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [639 kB]
+Get:19 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [132 kB]
+Get:20 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [401 kB]
+Get:21 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [127 kB]
+Get:22 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [208 kB]
+Get:23 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,056 B]
+Fetched 5,313 kB in 3s (1,524 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+26 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+All packages are up to date.
+Get:1 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:2 https://download.docker.com/linux/ubuntu resolute InRelease [32.5 kB]
+Get:3 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [764 kB]
+Get:4 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [228 kB]
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:6 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:7 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Fetched 1,162 kB in 1s (1,537 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+1 package can be upgraded. Run 'apt list --upgradable' to see it.
+Get:1 https://download.docker.com/linux/ubuntu resolute InRelease [32.5 kB]
+Get:2 https://download.docker.com/linux/ubuntu resolute/stable amd64 Packages [35.9 kB]
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:4 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:5 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:6 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [779 kB]
+Get:7 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:8 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [956 kB]
+Get:9 http://in.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [212 kB]
+Get:10 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [170 kB]
+Get:11 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [110 kB]
+Get:12 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [685 kB]
+Get:13 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [141 kB]
+Get:14 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [439 kB]
+Get:15 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [142 kB]
+Get:16 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [208 kB]
+Get:17 http://in.archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64 Packages [29.6 kB]
+Get:18 http://in.archive.ubuntu.com/ubuntu resolute-updates/multiverse Translation-en [4,468 B]
+Get:19 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,056 B]
+Get:20 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.6 kB]
+Get:21 http://security.ubuntu.com/ubuntu resolute-security/restricted amd64 Packages [643 kB]
+Get:22 http://security.ubuntu.com/ubuntu resolute-security/restricted Translation-en [134 kB]
+Get:23 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [250 kB]
+Get:24 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [83.9 kB]
+Get:25 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [62.6 kB]
+Get:26 http://security.ubuntu.com/ubuntu resolute-security/multiverse amd64 Packages [28.6 kB]
+Get:27 http://security.ubuntu.com/ubuntu resolute-security/multiverse Translation-en [4,024 B]
+Fetched 5,609 kB in 8s (698 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+43 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Get:2 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Hit:3 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Get:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:5 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.7 kB]
+Get:6 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [62.7 kB]
+Get:7 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:8 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [960 kB]
+Get:9 http://in.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [213 kB]
+Get:10 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [110 kB]
+Get:11 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [689 kB]
+Get:12 http://in.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [142 kB]
+Get:13 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [439 kB]
+Get:14 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [208 kB]
+Get:15 http://in.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,056 B]
+Fetched 3,281 kB in 3s (1,114 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+4 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Hit:1 https://download.docker.com/linux/ubuntu resolute InRelease
+Hit:2 http://in.archive.ubuntu.com/ubuntu resolute InRelease
+Hit:3 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Get:4 http://in.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Hit:5 http://in.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Get:6 http://in.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [960 kB]
+Get:7 http://in.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [439 kB]
+Fetched 1,536 kB in 3s (459 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+All packages are up to date.

@@ -1,0 +1,8 @@
+alice@example.com
+bob.smith@work.org
+not-an-email
+carol_99@mail.co.uk
+Dave@Example.COM
+555-123-4567
+(555) 987-6543
+5551234567

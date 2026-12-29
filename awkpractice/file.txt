@@ -1,0 +1,6 @@
+Item    Model   Country Cost
+Phone   iPhone  USA     999
+Laptop  MacBook USA     1299
+Watch   Galaxy  Korea   299
+Tablet  iPad    USA     499
+Camera  Sony    Japan   799

@@ -1,0 +1,17 @@
+#!/bin/bash
+
+greet() {
+	local name=$1
+	echo "hello $name"
+}
+
+goodbye() {
+
+	local name=$1
+	echo "bye $name"
+}
+
+if ! (return 2>/dev/null); then
+	greet dave
+	goodbye dave
+fi

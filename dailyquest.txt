@@ -1,0 +1,14 @@
+Create a file with vim or edit this file to practice vim cmds.
+Create a file/dir anywhere and find it using locate or find cmd.
+After finding the file, zip it in cwd using gzip/tar
+Create a tar ball and then append files to it
+Change the permissions of it and then change its ownership to something newly created using groupadd or useradd
+create a file then rename it
+Delete/Move/Copy stuff
+Tryout rsync
+use grep -E (extended grep) to search for files n stuff
+Tryout regex expressions
+Sort based on a key column n numerical sorting
+Sort files using multiple keys and the date field
+Try out here docs n here strings
+try out parameter expansion, like string subs, deletion from right or left side of string, using the backreference &

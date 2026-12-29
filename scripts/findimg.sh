@@ -1,0 +1,8 @@
+#!/bin/bash
+
+for f in ./images/*; do
+	bname=$(basename "$f")
+	name=$(echo "$bname" | cut -d - -f 1)
+	date=$(echo "$bname" | cut -d - -f 2- | cut -d . -f 1 | xargs echo)
+	echo "$date : $name"
+done

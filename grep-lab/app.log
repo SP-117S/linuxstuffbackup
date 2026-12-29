@@ -1,0 +1,8 @@
+2026-11-10 08:15:22 INFO  user=alice ip=192.168.1.10 action=login status=200
+2026-11-10 08:16:05 ERROR user=bob ip=10.0.0.5 action=upload status=500 msg="disk full"
+2026-11-10 08:17:41 WARN  user=carol ip=172.16.0.9 action=login status=401
+2026-11-10 08:19:03 INFO  user=alice ip=192.168.1.10 action=download status=200
+2026-11-10 09:02:11 ERROR user=dave ip=203.0.113.77 action=login status=403 msg="ip blocked"
+2026-11-10 09:05:30 INFO  user=erin ip=10.0.0.23 action=login status=200
+2026-11-10 09:07:48 DEBUG user=bob ip=10.0.0.5 action=retry status=200
+2026-11-10 09:15:00 ERROR user=carol ip=172.16.0.9 action=upload status=502 msg="bad gateway"
